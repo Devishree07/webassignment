@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Aarav Sharma</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">AS</span>
+        <span>Aarav Sharma</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul id="navLinks" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-Data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle color theme">Dark Mode</button>
+        <button id="menuToggle" class="icon-btn menu-toggle" type="button" aria-label="Toggle navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-banner">
+      <div>
+        <h1>Contact Me</h1>
+        <p>Send a message for internship opportunities, collaborations, or academic inquiries.</p>
+      </div>
+    </section>
+
+    <div class="grid-2">
+      <section class="card" aria-labelledby="form-heading">
+        <h2 id="form-heading">Send a Message</h2>
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="senderName">Your Name</label>
+            <input id="senderName" class="form-control" type="text" placeholder="e.g. Priya Nair" required />
+          </div>
+          <div class="form-group">
+            <label for="senderEmail">Email Address</label>
+            <input id="senderEmail" class="form-control" type="email" placeholder="e.g. priya@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="senderSubject">Subject</label>
+            <input id="senderSubject" class="form-control" type="text" placeholder="Internship / Project Inquiry" />
+          </div>
+          <div class="form-group">
+            <label for="senderMessage">Message</label>
+            <textarea id="senderMessage" class="form-control" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Submit Message</button>
+          <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+
+      <aside class="card" aria-labelledby="direct-info-heading">
+        <h2 id="direct-info-heading">Direct Contact Details</h2>
+        <dl class="info-list" style="grid-template-columns: 1fr;">
+          <div class="info-list-item">
+            <dt>Email</dt>
+            <dd><a href="mailto:aarav.sharma@example.com">aarav.sharma@example.com</a></dd>
+          </div>
+          <div class="info-list-item">
+            <dt>Phone</dt>
+            <dd>+91 98765 43210</dd>
+          </div>
+          <div class="info-list-item">
+            <dt>Location</dt>
+            <dd>Indiranagar, Bengaluru, Karnataka, India</dd>
+          </div>
+          <div class="info-list-item">
+            <dt>Quick Navigation</dt>
+            <dd><a href="resume.html">Resume</a> &bull; <a href="biodata.html">Bio-Data</a></dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+  </main>
+
+  <button id="backToTop" type="button" aria-label="Back to top">&uarr; Top</button>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Aarav Sharma. All rights reserved.</span>
+      <span>Built with Semantic HTML5, CSS3, jQuery &amp; JavaScript</span>
+    </div>
+  </footer>
+</body>
+</html>
